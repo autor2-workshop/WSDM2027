@@ -246,6 +246,13 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 .name a:hover { text-decoration: underline; }
 .aff { color: var(--meta); font-size: 0.9rem; line-height: 1.4; }
 
+/* Program committee */
+.pc-list { columns: 2; column-gap: 2rem; padding-left: 1.1rem; margin: 0; }
+.pc-list li { margin: 0.3rem 0; break-inside: avoid; }
+@media (max-width: 600px) {
+  .pc-list { columns: 1; }
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
