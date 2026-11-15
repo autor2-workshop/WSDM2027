@@ -248,7 +248,7 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 
 /* Program committee */
 .pc-list { columns: 2; column-gap: 2rem; padding-left: 1.1rem; margin: 0; }
-.pc-list li { margin: 0.3rem 0; break-inside: avoid; }
+.pc-list li { margin: 0 0 0.6rem; break-inside: avoid; }
 @media (max-width: 600px) {
   .pc-list { columns: 1; }
 }
