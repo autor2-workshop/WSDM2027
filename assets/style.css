@@ -270,3 +270,11 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .hero-logos img { height: 40px; }
   .dates td { white-space: normal; }
 }
+
+/* Accepted papers */
+.paper-list { list-style: none; padding: 0; margin: 0; }
+.paper-list li { padding: 0.7rem 0; border-bottom: 1px solid var(--border); }
+.paper-list li:first-child { padding-top: 0; }
+.paper-list li:last-child { border-bottom: none; }
+.paper-title { display: block; font-weight: 600; }
+.paper-authors { display: block; color: var(--meta); font-size: 0.95rem; }

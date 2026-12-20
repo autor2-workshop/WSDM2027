@@ -17,3 +17,7 @@ assets/img/Lizhu.jpg
 
 # Source for assets/img/social-card.jpg (render with headless Chrome at 1200x630)
 social-card-template.html
+
+# CMT exports (author emails, reviewer assignments, rejected papers)
+*.xls
+*.xlsx
